@@ -1,0 +1,4 @@
+Lalezar (Borna Izadpanah) e Changa (Eduardo Tunni), distribuídas pelo Google Fonts
+sob a SIL Open Font License 1.1: https://openfontlicense.org
+Uso comercial permitido. A página carrega as fontes direto do Google Fonts;
+estes arquivos servem para o Rive, para design e para hospedar as fontes localmente se preferir.
